@@ -1,0 +1,33 @@
+{
+  "metric_cols": [
+    "m_latency_ms",
+    "m_jitter_ms",
+    "m_packet_loss_pct",
+    "m_if_util_pct",
+    "m_cpu_pct",
+    "m_crc_errors",
+    "m_bgp_neighbors_down",
+    "m_ospf_neighbors_down",
+    "m_signal_db",
+    "m_syn_per_sec",
+    "m_http_5xx_per_min",
+    "m_flaps_5min"
+  ],
+  "priority_cols": [
+    "m_latency_ms",
+    "m_jitter_ms",
+    "m_packet_loss_pct",
+    "m_if_util_pct",
+    "m_cpu_pct",
+    "m_crc_errors",
+    "m_bgp_neighbors_down",
+    "m_ospf_neighbors_down",
+    "m_signal_db",
+    "m_syn_per_sec",
+    "m_http_5xx_per_min",
+    "m_flaps_5min",
+    "affected_sites",
+    "affected_users",
+    "triage_rank"
+  ]
+}
